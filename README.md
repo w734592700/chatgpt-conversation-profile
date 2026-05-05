@@ -8,8 +8,8 @@ Open a new ChatGPT conversation and send an initialization prompt that asks Chat
 
 ## Current Profile
 
-- Markdown: `conversation-profile-wangbobo-0505-v1.3.md`
-- Text backup: `conversation-profile-wangbobo-0505-v1.3.txt`
+- Markdown: `conversation-profile-wangbobo-0505-v1.4.md`
+- Text backup: `conversation-profile-wangbobo-0505-v1.4.txt`
 
 ## Note
 
